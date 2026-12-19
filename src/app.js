@@ -1,3 +1,4 @@
+import "./site-count.js";
 import i18n, { initI18n } from "./i18n.js";
 import { initTheme } from "./theme.js";
 import { loadLatestHartLinkRelease } from "./hartlink-release.js";
